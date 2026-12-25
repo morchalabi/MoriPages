@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html style="font-size: 16px;" lang="en"><head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="utf-8">
+    <meta name="keywords" content="Post 1 Headline">
+    <meta name="description" content="">
+    <title>Inside a Local AI Server: An Interactive Architecture Blueprint</title>
+    <link rel="stylesheet" href="../nicepage.css" media="screen">
+<link rel="stylesheet" href="../Post-Template.css" media="screen">
+    <script class="u-script" type="text/javascript" src="../jquery.js" defer=""></script>
+    <script class="u-script" type="text/javascript" src="../nicepage.js" defer=""></script>
+    <meta name="generator" content="Nicepage 7.14.0, nicepage.com">
+    
+    
+    
+    <link id="u-page-google-font" rel="stylesheet" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Roboto:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800">
+    <script type="application/ld+json">{
+		"@context": "http://schema.org",
+		"@type": "Organization",
+		"name": "MoriPages"
+}</script>
+    <meta name="theme-color" content="#478ac9">
+  <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+<script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script><meta data-intl-tel-input-cdn-path="intlTelInput/"></head>
+  <body data-path-to-root="./" data-include-products="false" class="u-body u-clearfix u-xl-mode" data-lang="en"><header class="u-clearfix u-header u-header" id="header"><div class="u-clearfix u-sheet u-valign-middle-lg u-valign-middle-md u-valign-middle-sm u-valign-middle-xs u-sheet-1">
+        <nav class="u-menu u-menu-one-level u-offcanvas u-menu-1" role="navigation">
+          <div class="menu-collapse" style="font-size: 1rem; letter-spacing: 0px;">
+            <a class="u-button-style u-custom-left-right-menu-spacing u-custom-padding-bottom u-custom-top-bottom-menu-spacing u-hamburger-link u-nav-link u-text-active-palette-1-base u-text-hover-palette-2-base" href="#" tabindex="-1" aria-label="Open menu" aria-controls="1352">
+              <svg class="u-svg-link" viewBox="0 0 24 24"><use xlink:href="#menu-hamburger"></use></svg>
+              <svg class="u-svg-content" version="1.1" id="menu-hamburger" viewBox="0 0 16 16" x="0px" y="0px" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg"><g><rect y="1" width="16" height="2"></rect><rect y="7" width="16" height="2"></rect><rect y="13" width="16" height="2"></rect>
+</g></svg>
+            </a>
+          </div>
+          <div class="u-custom-menu u-nav-container">
+            <ul class="u-nav u-unstyled u-nav-1" role="menubar"><li role="none" class="u-nav-item"><a role="menuitem" class="u-button-style u-nav-link u-text-active-palette-1-base u-text-hover-palette-2-base" href="../" style="padding: 10px 20px;">Home</a>
+</li><li role="none" class="u-nav-item"><a role="menuitem" class="u-button-style u-nav-link u-text-active-palette-1-base u-text-hover-palette-2-base" href="../About.html" style="padding: 10px 20px;">About</a>
+</li><li role="none" class="u-nav-item"><a role="menuitem" class="u-button-style u-nav-link u-text-active-palette-1-base u-text-hover-palette-2-base" href="../Contact.html" style="padding: 10px 20px;">Contact</a>
+</li><li role="none" class="u-nav-item"><a role="menuitem" class="u-button-style u-nav-link u-text-active-palette-1-base u-text-hover-palette-2-base" href="../Blog.html" style="padding: 10px 20px;">Blog</a>
+</li></ul>
+          </div>
+          <div class="u-custom-menu u-nav-container-collapse" id="1352" role="region" aria-label="Menu panel">
+            <div class="u-black u-container-style u-inner-container-layout u-opacity u-opacity-95 u-sidenav">
+              <div class="u-inner-container-layout u-sidenav-overflow">
+                <div class="u-menu-close" tabindex="-1" aria-label="Close menu"></div>
+                <ul class="u-align-center u-nav u-popupmenu-items u-unstyled u-nav-2" role="menubar"><li role="none" class="u-nav-item"><a role="menuitem" class="u-button-style u-nav-link" href="../">Home</a>
+</li><li role="none" class="u-nav-item"><a role="menuitem" class="u-button-style u-nav-link" href="../About.html">About</a>
+</li><li role="none" class="u-nav-item"><a role="menuitem" class="u-button-style u-nav-link" href="../Contact.html">Contact</a>
+</li><li role="none" class="u-nav-item"><a role="menuitem" class="u-button-style u-nav-link" href="../Blog.html">Blog</a>
+</li></ul>
+              </div>
+            </div>
+            <div class="u-black u-menu-overlay u-opacity u-opacity-70"></div>
+          </div>
+        </nav>
+      </div></header>
+    <section class="u-align-center u-clearfix u-container-align-center u-section-1" id="block-1">
+      <div class="u-clearfix u-sheet u-valign-middle-md u-valign-middle-sm u-valign-middle-xs u-sheet-1"><!--post_details--><!--post_details_options_json--><!--{"source":""}--><!--/post_details_options_json--><!--blog_post-->
+        <div class="u-container-style u-expanded-width u-post-details u-post-details-1">
+          <div class="u-container-layout u-valign-middle u-container-layout-1"><!--blog_post_image-->
+            <img alt="" class="u-blog-control u-expanded-width u-image u-image-default u-image-1" src="../images/local-ai-architecture.jpg"><!--/blog_post_image--><!--blog_post_header-->
+            <h2 class="u-blog-control u-text u-text-1">Inside a Local AI Server: An Interactive Architecture Blueprint</h2><!--/blog_post_header--><!--blog_post_metadata-->
+            <div class="u-blog-control u-metadata u-metadata-1"><!--blog_post_metadata_date--><span class="u-meta-date u-meta-icon">Dec 20, 2026</span><!--/blog_post_metadata_date--><!--blog_post_metadata_category--><span class="u-meta-category u-meta-icon"><a href="/blog/blog.html#/blog-1///5">ANN</a></span><!--/blog_post_metadata_category--><!--blog_post_metadata_comments--><span class="u-meta-comments u-meta-icon"><!--blog_post_metadata_comments_content-->Comments (0)<!--/blog_post_metadata_comments_content--></span><!--/blog_post_metadata_comments-->
+            </div><!--/blog_post_metadata--><!--blog_post_content-->
+            <div class="u-align-justify u-blog-control u-post-content u-text u-text-2 fr-view"><div id="mp-lock" data-mode="fragment" data-salt="0b97e4e892e3e6fa2f4ce9208798e9c5" data-iter="600000"><noscript><p>This post is password protected. Enable JavaScript to unlock it.</p></noscript></div>
+<script id="mp-payload" type="application/octet-stream">
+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
+</script>
+<script src="protected.js"></script></div><!--/blog_post_content-->
+          </div>
+        </div><!--/blog_post--><!--/post_details-->
+      </div>
+    </section>
+    
+    
+    
+    <footer class="u-align-center u-clearfix u-container-align-center u-footer u-grey-80 u-footer" id="footer"><div class="u-clearfix u-sheet u-sheet-1">
+        <p class="u-small-text u-text u-text-variant u-text-1">Personal website of Mori Chalabi, PhD, 2025</p>
+      </div></footer>
+    <section class="u-backlink u-clearfix u-grey-80"></section>
+  
+</body></html>
